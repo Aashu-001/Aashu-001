@@ -30,7 +30,7 @@ Here are some ideas to get you started:
 
 ## 🧠 Coding Profiles
 
-- 💻 LeetCode: 650+ problems solved | Rating: 1735
+- 💻 LeetCode: 700+ problems solved | Rating: 1735
 - 🏆 CodeChef: Rating 1394
 
 ---
